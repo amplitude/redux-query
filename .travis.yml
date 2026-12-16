@@ -4,7 +4,7 @@ node_js:
 cache:
   yarn: true
 script:
-  - lerna bootstrap
+  - yarn build
   - yarn run test
   - yarn flow-check
 after_success:

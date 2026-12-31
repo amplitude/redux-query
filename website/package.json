@@ -13,7 +13,7 @@
   },
   "resolutions": {
     "**/kind-of": "6.0.3",
-    "**/http-cache-semantics": "4.1.1",
+    "**/http-cache-semantics": "4.3.0",
     "**/loader-utils": "3.2.1",
     "**/shell-quote": "^1.7.3",
     "**/trim-newlines": "3.0.1",

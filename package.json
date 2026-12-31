@@ -35,7 +35,8 @@
     "nx/follow-redirects": "^1.16.3",
     "lerna/tar": "^7.5.24",
     "lerna/js-yaml": "^4.3.2",
-    "codecov/js-yaml": "^3.15.2"
+    "codecov/js-yaml": "^3.15.2",
+    "nx/smol-toml": "1.9.1"
   },
   "jest": {
     "coveragePathIgnorePatterns": [
